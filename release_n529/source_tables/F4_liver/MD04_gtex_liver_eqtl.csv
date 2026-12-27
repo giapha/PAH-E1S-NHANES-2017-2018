@@ -1,0 +1,12 @@
+gene,arm,liver_TPM,n_liver_cis_eQTL,min_eQTL_p
+SLCO1B1,uptake,56.7405,0,
+SLCO1B3,uptake,41.3091,0,
+SLCO2B1,uptake,92.4977,7,8.03e-06
+SULT1E1,production,9.96643,33,9.64e-07
+STS,production,2.6642900000000003,0,
+ABCC2,efflux,60.102,0,
+ABCG2,efflux,4.0431,0,
+PAPSS2,cofactor,48.331,0,
+NR1I2,xenosensor,42.5814,0,
+NR1I3,xenosensor,98.7381,0,
+SLC10A6,reimport,0.062400300000000006,0,

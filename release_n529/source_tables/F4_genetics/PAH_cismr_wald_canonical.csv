@@ -1,0 +1,5 @@
+role,variant,outcome,beta_SD,ci_low,ci_high,p,direction,note
+primary,rs4149056-C,"E1S (METSIM 6136 men, Yin2022 GCST90140184)",0.54,0.466,0.614,5e-47,C-allele (reduced OATP1B1 fn) raises outcome,"single-SNP Wald; gene->E1S, NOT PAH instrument"
+replication,rs4149056-C,"estrone-conjugates (Mayo women, Dudenkov2017)",,,,4e-11,C-allele (reduced OATP1B1 fn) raises outcome,direction-concordant
+replication,rs4149056-C,"E1S (AI women, Dempsey2019)",,,,,C-allele (reduced OATP1B1 fn) raises outcome,direction-concordant
+genetic_bilirubin_nuance,rs4149056-C,total bilirubin (GCST90448601),0.19,,,3e-44,C-allele (reduced OATP1B1 fn) raises outcome,"KEY: genetics DOES raise bilirubin (full OATP1B1 loss); PAH does NOT -> chemical phenotype is sulfate-SELECTIVE, narrower than global blockade"

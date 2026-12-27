@@ -1,0 +1,10 @@
+ligand	role	ring	affinity_8HNH_kcal_mol	heavy_atoms	ligand_efficiency	epi_E1S_pct	centroid_dist_to_E1S_A	claim_boundary
+1-naphthol	CTRL_neg_lowring	2	-6.015	11	0.5468	-15.672708	5.5457	Low-ring negative control; distal from E1S region
+2-hydroxyfluorene	TEST_neutral_fluorene	3	-6.987	14	0.4991	18.633277	4.2114	Fluorene now included; intermediate/distant spatial comparator
+3-hydroxyfluorene	TEST_neutral_fluorene	3	-7.111	14	0.5079	19.638153	4.4662	Fluorene now included; intermediate/distant spatial comparator
+2-hydroxyphenanthrene	TEST_hit	3	-7.026	15	0.4684	21.714349	2.9218	Phenanthrene-axis hit; spatial compatibility only
+3-hydroxyphenanthrene	TEST_hit	3	-7.426	15	0.4951	21.714349	3.9433	Phenanthrene-axis hit; spatial compatibility only
+1-hydroxyphenanthrene	TEST_specificity	3	-7.279	15	0.4853	13.742977	3.3377	Same-parent phenanthrene comparator; spatial compatibility only
+1-hydroxypyrene	TEST_primary	4	-7.971	17	0.4689	27.919029	1.3187	Pyrene-axis lead; closest E1S-region co-occupancy; not inhibition
+estrone-3-sulfate	CTRL_pos_substrate	4	-9.175	24	0.3823		0.0000	Endogenous substrate reference pose
+benzo[a]pyrene	TEST_truePAH_ref	5	-9.824	20	0.4912		2.2723	True-PAH reference; not urinary OH-PAH biomarker

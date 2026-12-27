@@ -1,0 +1,10 @@
+ligand,role,ring,affinity_8HNH,heavy_atoms,ligand_efficiency,epi_E1S_pct,centroid_dist_to_E1S_A
+1-naphthol,CTRL_neg_lowring,2,-6.015,11,0.5468181818181818,-15.672708,5.5456800426744755
+2-hydroxyfluorene,TEST_neutral_fluorene,3,-6.987,14,0.49907142857142855,18.633277,4.211425568597194
+3-hydroxyfluorene,TEST_neutral_fluorene,3,-7.111,14,0.5079285714285714,19.638153,4.466204777823472
+2-hydroxyphenanthrene,TEST_hit,3,-7.026,15,0.4684,21.714349,2.9218045111402478
+3-hydroxyphenanthrene,TEST_hit,3,-7.426,15,0.49506666666666665,21.714349,3.943252528361669
+1-hydroxyphenanthrene,TEST_specificity,3,-7.279,15,0.4852666666666667,13.742977,3.3376659301553087
+1-hydroxypyrene,TEST_primary,4,-7.971,17,0.4688823529411765,27.919029,1.3186566104250095
+estrone-3-sulfate,CTRL_pos_substrate,4,-9.175,24,0.3822916666666667,,0.0
+benzo[a]pyrene,TEST_truePAH_ref,5,-9.824,20,0.49119999999999997,,2.272250862076703

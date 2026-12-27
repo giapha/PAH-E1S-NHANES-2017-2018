@@ -2,9 +2,15 @@
 
 This repository contains reproducibility code for the manuscript:
 
-`Urinary phenanthrene and pyrene biomarkers are associated with selective serum estrone sulfate accumulation in adult men`
+`Urinary phenanthrene and pyrene biomarkers are associated with selective serum estrone sulfate phenotype in adult men`
 
 Repository URL: <https://github.com/giapha/PAH-E1S-NHANES-2017-2018>
+
+## N=529 submission candidate
+
+This branch, `n529-submission-candidate-20261227`, contains the synchronized N=529 release under [`release_n529/`](release_n529/). The branch corresponds to the merged-figure Exposure & Health candidate. It includes aggregate source tables, ST1-ST4, Figure 3 q60 mapping, mechanism source maps, build scripts, public-code snapshot files and a SHA256 manifest.
+
+The locked primary domain is N=529. The current primary estimates are +27.919% E1S per IQR for 1-hydroxypyrene and +21.714% for the combined 2/3-hydroxyphenanthrene assay. These values are association estimates in the locked WTSA2YR domain. The public mechanism layers remain contextual and hypothesis-generating.
 
 The analysis uses public NHANES 2017-2018 files to evaluate urinary monohydroxylated polycyclic aromatic hydrocarbon biomarkers, serum estrone sulfate, active estrogen comparators, lipid context, and survey design variables in adult men. Public NHANES 2013-2016 files are used only for the independent active-hormone comparison because estrone sulfate was unavailable in those cycles.
 
@@ -43,15 +49,17 @@ The scripts write generated aggregate outputs to `results/` and intermediate RDS
 
 All journal-facing models use Taylor-linearized NHANES survey designs with the component-specific examination weight. Analytic domains are defined within all positive-weight records. Confidence intervals and two-sided P values use the survey design degrees of freedom (represented primary sampling units minus strata), and Benjamini-Hochberg correction is applied within the prespecified outcome families documented in the script. Dose-response shape is assessed with three-knot natural splines and a design-based F test of the nonlinear component.
 
-Unweighted BKMR, WQS, and qgcomp analyses are not part of the submitted manuscript or the reproducibility route.
+Unweighted BKMR, WQS, and qgcomp analyses are included in `release_n529` as secondary component-ranking context. They do not replace the survey-weighted primary inference and do not establish causality.
 
 ## Locked Headline Check
 
-The July 2026 clean run reproduces the manuscript estimates:
+The N=529 clean run reproduces the current manuscript estimates:
 
-- 1-hydroxypyrene: +28.3% E1S per IQR (95% CI 12.3 to 46.6; FDR = 0.0072)
-- 2/3-hydroxyphenanthrene: +22.8% E1S per IQR (95% CI 7.8 to 39.8; FDR = 0.0128)
-- pyrene-associated estrone: +5.3%, nominal only (endocrine-family FDR = 0.055)
+- 1-hydroxypyrene: +27.919% E1S per IQR in the locked WTSA2YR domain
+- combined 2/3-hydroxyphenanthrene: +21.714% E1S per IQR in the locked WTSA2YR domain
+- pyrene-associated estrone: +5.1%, nominal only
+
+The source rows, confidence intervals and multiplicity fields are in `release_n529/source_tables/` and the source-data manifest.
 
 ## Interpretation Boundary
 

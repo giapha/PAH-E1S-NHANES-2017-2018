@@ -1,0 +1,12 @@
+ligand,affinity_kcal,heavy_atoms,ligand_efficiency,centroid_dist_to_estradiol_A,epi_E1S_pct
+estrone,-9.865,21,-0.47,0.35,
+estradiol,-9.648,21,-0.459,0.79,
+1-hydroxyphenanthrene,-8.336,15,-0.556,1.19,13.742977
+2-hydroxyphenanthrene,-8.543,15,-0.57,1.48,21.714349
+2-hydroxyfluorene,-8.221,14,-0.587,1.49,18.633277
+1-hydroxypyrene,-9.217,17,-0.542,1.59,27.919029
+3-hydroxyphenanthrene,-8.339,15,-0.556,1.84,21.714349
+3-hydroxyfluorene,-8.019,14,-0.573,1.99,19.638153
+benzo[a]pyrene,-11.277,20,-0.564,2.01,
+estrone-3-sulfate,-11.332,25,-0.453,4.2,
+1-naphthol,-6.39,11,-0.581,4.24,-15.672708

@@ -1,0 +1,14 @@
+gene	ensembl	json_gene	peak_celltype	nCPM	specificity
+SLCO1B1	ENSG00000134538	SLCO1B1	Hepatocytes	247.1	Cell type enriched
+SLCO1B3	ENSG00000111700	SLCO1B3	Hepatocytes	66.3	Cell type enriched
+SLCO2B1	ENSG00000137491	SLCO2B1	Microglia	659.0	Group enriched
+ABCC2	ENSG00000023839	ABCC2	Hepatocytes	583.5	Cell type enriched
+ABCG2	ENSG00000118777	ABCG2	Breast lactating cells	316.5	Group enriched
+ABCC3	ENSG00000108846	ABCC3	Adrenal cortex cells	816.2	Cell type enhanced
+NR1I3	ENSG00000143257	NR1I3	Hepatocytes	194.8	Cell type enriched
+NR1I2	ENSG00000144852	NR1I2	Enterocytes	61.1	Cell type enhanced
+SULT1E1	ENSG00000109193	SULT1E1	Conjunctival goblet cells	139.8	Cell type enhanced
+STS	ENSG00000101846	STS	Foveolar cells	244.3	Cell type enhanced
+CYP1A1	ENSG00000140465	CYP1A1	Epididymal clear cells	51.0	Cell type enhanced
+AHR	ENSG00000106546	AHR	Papillary tip epithelial cells	224.9	Cell type enhanced
+SLC10A6	ENSG00000145283	SLC10A6	Late spermatids	322.4	Cell type enhanced
